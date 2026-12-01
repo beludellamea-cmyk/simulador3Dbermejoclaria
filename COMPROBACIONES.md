@@ -37,14 +37,17 @@ Chromium automatizado, sin internet, con gráficos por software.
 - Pictogramas de ejemplo, no ARASAAC.
 - Medidas, peso y autonomía (3 a 4 h) son estimaciones.
 
-## Presupuesto
-- Prototipo, ítems con precio: **$ 749.391** (imprescindible $ 633.012,50; opcional $ 116.378,50).
-- Falta cotizar: impresión 3D o servicio de impresión.
-- IA, plan pago de ejemplo: aprox. $ 4.108 por mes (supuesto de 300 consultas). Plan gratuito: $ 0, solo con datos inventados.
-- Electrónica de la gota para la alternativa económica: $ 91.930,50.
-- Producto final integrado: sin total.
-- La Raspberry Pi 5 subió respecto de la versión anterior ($ 298.791).
-- Solo algunos precios se verificaron abriendo la tienda (amplificador, Raspberry Pi 5, cooler, fuente, cable de video y filamento). El resto se vio en el buscador. Varios figuran sin stock o con compra mínima o en pack: está anotado en cada ítem.
+## Presupuesto (actualizado el 01/12/2026)
+Fuente: `PRESUPUESTO_BermejoOne.csv`, precios consultados el 01/12/2026, sin envío.
+- Prototipo estimado con impresión 3D tercerizada: **$ 890.252**. Es una estimación, no un precio de fabricación.
+  - Imprescindibles: $ 742.137. Opcionales: $ 148.115.
+  - Rango según la impresión 3D: $ 841.252 a $ 939.252.
+  - Con impresión propia (PLA del instituto, $ 18.000): $ 813.252. Reemplaza la impresión tercerizada, no se suman.
+- Versión económica (electrónica de la gota, cables y reserva): **$ 157.736**. Usa equipos del instituto.
+- IA, plan pago de ejemplo: **≈ $ 5.624 por mes** (US$ 3,45: 150 min de entrada y 150 min de salida al mes). Plan gratuito: $ 0, solo con datos inventados. El tipo de cambio de $ 1.630 por dólar es ilustrativo y no está verificado.
+- Producto final integrado: sin total. La referencia del motor de proyección (TI DLPDLCR2000EVM) es de US$ 152,46 en listado internacional, fuera del total.
+
+Precios publicados, de catálogo o de listado: el CSV indica el estado de cada uno. Las estimaciones (impresión 3D y reserva de insumos) son supuestos marcados como tales. No se comprobó el stock ni la compra en cada tienda.
 
 ## Créditos
 elvarofficial/teardown y whaleyxbt/claude-motion (MIT). Modelo 3D con three.js (MIT).
