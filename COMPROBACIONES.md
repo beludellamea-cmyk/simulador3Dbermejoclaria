@@ -48,3 +48,14 @@ Chromium automatizado, sin internet, con gráficos por software.
 
 ## Créditos
 elvarofficial/teardown y whaleyxbt/claude-motion (MIT). Modelo 3D con three.js (MIT).
+
+## Rediseño de celular y escritorio
+
+Cambios: cabecera compacta con menú de accesibilidad identificado (tamaño de letra, alto contraste, reducir movimiento), modelo ocupando la mayor parte del espacio, explicaciones debajo del modelo, una sola barra de recorrido (anterior, siguiente, pausa, repetir, salir), navegación con íconos y nombres, zonas seguras de iPhone y Android, panel colapsable y Modo presentación en escritorio.
+
+Verificado en navegador simulado (Chromium con renderizado por software):
+- Sin desbordamiento horizontal en 320, 360, 390 y 412 px (celular), 768 px (tableta), 844×390 (celular apaisado), 1024, 1366 y 1920 px.
+- Sin errores de consola en el recorrido, el menú de accesibilidad, el despiece y las funciones.
+- Capturas en `capturas/`: recorrido automático, vista explosionada, funciones, menú de accesibilidad y modo presentación.
+
+No verificado: celulares reales, Safari en iPhone, Firefox y proyectores físicos. La pantalla completa del navegador depende del permiso del dispositivo; en su defecto se usa una vista ampliada dentro de la página.
