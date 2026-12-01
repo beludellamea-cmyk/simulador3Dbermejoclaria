@@ -40,6 +40,6 @@
 2. **El objeto (40 s).** «CLARIA Pocket es una gota que se lleva colgada. BERMEJO ONE es su base en el aula. Sirven para escuchar, preguntar y mirar sin una pantalla en la mano.»
 3. **Simulador en vivo (100 s).** Escena de colgante. Botones Cerebro, Micrófono y Batería. Despiece. «Piensa la placa y la Raspberry Pi; la IA está en internet. Escucha el micrófono. Se mueve solo el ventilador. La energía sale de la batería y de la fuente.»
 4. **Qué se necesita (40 s).** Placa con cámara y micrófono, parlante, batería, Raspberry Pi, proyector y carcasas.
-5. **Cuánto sale (40 s).** «El prototipo suma $ 749.391 en los ítems con precio, falta cotizar la impresión 3D y la IA se paga por mes. Económica: $ 91.930,50 de electrónica de la gota, usando equipos del instituto.» Decí tus fuentes y fechas después de chequear.
+5. **Cuánto sale (40 s).** «El prototipo estimado suma $ 890.252, con impresión 3D tercerizada; es una estimación y no el precio de un producto fabricado. Los imprescindibles son $ 742.137. La versión económica suma $ 157.736, usando equipos del instituto. La IA cuesta unos $ 5.624 por mes con un uso de ejemplo.» Decí tus fuentes y la fecha de consulta (01/12/2026) después de chequear.
 6. **Video (60 s).**
 7. **Para pensar (20 s).** «¿La gente va a dejar el celular? Mi objeto no lo reemplaza: puede ayudar a depender menos de la pantalla en algunas actividades. Eso habría que probarlo.» Cambialo por tu propia opinión.
