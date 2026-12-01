@@ -1,51 +1,50 @@
-# BERMEJO ONE + CLARIA Pocket · Resumen de comprobaciones (30/11/2026)
+# BERMEJO ONE + CLARIA Pocket · Comprobaciones (30/11/2026)
 
-Versión para revisar y aprobar. Todavía no se hizo el video.
+Versión para tu revisión. No se hizo el video.
+
+## Qué cambió
+- **Diseño:** estudio de luces nuevo para los reflejos, champagne cepillado, sombras, modelos más grandes, líneas guía en el despiece, destello al conectar la gota y cámara que deriva suave en el recorrido.
+- **Información:** el recorrido tiene 15 pasos, desde el botón hasta la respuesta, con rótulos numerados sobre cada componente.
+- **Uso:** escenas de la gota como colgante y de la base en un aula. Las figuras no tienen rasgos.
+- **Accesibilidad:** letra más grande, menú «Accesibilidad», pausar y repetir, un botón por parte (con micrófono) y pestañas sin desplazamiento horizontal.
+- **Costos:** panel «¿Cuánto sale?» con prototipo, alternativa económica, producto final, IA mensual y validaciones pendientes.
 
 ## Probado
-Navegador Chromium automatizado, sin internet, con gráficos por software (sin placa de video).
+Chromium automatizado, sin internet, con gráficos por software.
 
 | Prueba | Resultado |
 |---|---|
-| Un solo index.html (aprox. 840 KB), sin pedidos externos | Correcto |
+| Un solo index.html (aprox. 860 KB), sin pedidos externos | Correcto |
 | Errores de consola en los recorridos de prueba | Ninguno |
-| Vistas 3/4, frente, lateral, posterior, superior; arrastre y zoom con rueda | Correcto |
-| Ensamblada, separada, explosionada, corte; desensamblar y ensamblar | Correcto |
-| Selección de pieza con explicación | Correcto |
-| Comprender, Crear, CLARIA, Juegos | Correcto (simuladas) |
-| Acople y recarga | Correcto (tiempo acelerado) |
-| Recorrido de 12 pasos, pausa y final (tiempos forzados en la prueba) | Correcto |
+| Vistas, despiece, corte, botones de partes con acercamiento de cámara | Correcto |
+| Comprender, Crear, CLARIA, Juegos, acople y recarga | Correcto (simulados) |
+| Escenas de colgante y aula | Correcto |
+| Pausar el recorrido y una demostración: el tiempo se detiene y luego sigue | Correcto |
 | Privacidad: bloquea las funciones que usan cámara o micrófono | Correcto |
-| Pantalla de celular simulada, 390 x 844 y horizontal 844 x 390 | Sin desborde horizontal de la página |
+| Ancho de celular simulado 390, 320 y horizontal 844 px | Sin desplazamiento horizontal |
+| Alto contraste, menos movimiento, letra grande, voz | Se activan sin errores |
 
-## Requisitos de tu pedido
-Cumplidos en la simulación: modelo 3D de ambos dispositivos, giro y zoom, vistas, despiece, corte, selección, animaciones, recorrido, recarga, ficha técnica, costos, cuatro demostraciones, ética y accesibilidad, interruptor de privacidad (simulado), funcionamiento sin internet.
-
-**Cumplimiento del instructivo del profesor: NO VERIFICADO.** No estaba entre los archivos adjuntos.
-
-## Pendiente de probar
-- Un celular real (Android y iPhone) y una netbook escolar: fluidez, gestos táctiles, pellizco para zoom.
+## Falta probar
+- Un celular real (Android y iPhone) y una netbook escolar: fluidez, tacto y pellizco. Las sombras y los reflejos nuevos exigen más al equipo; si va lento, el simulador intenta bajar la calidad solo.
 - Safari y Firefox.
-- La voz: depende de que el equipo tenga una voz en español instalada. No se pudo escuchar.
-- Lector de pantalla (NVDA o TalkBack) y contraste medido con herramienta.
+- La voz: no se pudo escuchar. Depende de que haya una voz en español instalada.
+- Lector de pantalla y contraste medido con herramienta.
 
-## Limitaciones del concepto
-- No es un producto fabricado. Las respuestas de las demostraciones están guionadas; no hay IA, cámara ni micrófono reales.
-- La proyección es sobre una superficie, no es un holograma. Tocar la imagen proyectada exige sensores y programación que no están probados.
-- Los pictogramas son dibujos de ejemplo, no ARASAAC.
-- Medidas (gota aprox. 44 x 64 x 23 mm, 50 g; base aprox. 180 mm de diámetro x 60 mm, 600 g) y autonomía son estimaciones.
-- Con estos componentes la autonomía calculada es de unas 3 a 4 h, no las 8 a 12 h de la lámina.
-- El módulo de proyección pequeño ronda los 20 lúmenes: necesita ambiente oscurecido, y proyectar desde tan poca altura requiere óptica de tiro corto, espejo o brazo.
-- El proyector comercial HY300 sirve como prototipo externo; no entra dentro de la base.
-- Compatibilidad entre piezas y temperatura sin probar.
+## Limitaciones
+- No es un producto fabricado. Las respuestas están guionadas; no hay IA, cámara ni micrófono reales.
+- La proyección no es un holograma ni es táctil por sí sola.
+- El realismo es de un modelo hecho con código en el navegador, no un render fotográfico.
+- Pictogramas de ejemplo, no ARASAAC.
+- Medidas, peso y autonomía (3 a 4 h) son estimaciones.
 
-## Costos
-Total con precio encontrado: $ 620.062 (gota $ 87.387, base $ 514.675, material compartido $ 18.000).
-Faltan precios: parlante, botón, interruptor de privacidad, sujeción, tarjeta/cable/botones.
-Los precios salen de resultados de búsqueda; no se abrió cada página de tienda. Confirmalos antes de presentar. No incluyen envío.
-
-## Enlace del proyecto original
-`.../BermejoAccesible-/` da error 404. El que funciona es https://beludellamea-cmyk.github.io/BERMEJOACCESIBLE/
+## Presupuesto
+- Prototipo, ítems con precio: **$ 749.391** (imprescindible $ 633.012,50; opcional $ 116.378,50).
+- Falta cotizar: impresión 3D o servicio de impresión.
+- IA, plan pago de ejemplo: aprox. $ 4.108 por mes (supuesto de 300 consultas). Plan gratuito: $ 0, solo con datos inventados.
+- Electrónica de la gota para la alternativa económica: $ 91.930,50.
+- Producto final integrado: sin total.
+- La Raspberry Pi 5 subió respecto de la versión anterior ($ 298.791).
+- Solo algunos precios se verificaron abriendo la tienda (amplificador, Raspberry Pi 5, cooler, fuente, cable de video y filamento). El resto se vio en el buscador. Varios figuran sin stock o con compra mínima o en pack: está anotado en cada ítem.
 
 ## Créditos
-Herramientas de armado: elvarofficial/teardown y whaleyxbt/claude-motion (licencia MIT). Modelo 3D con three.js (MIT).
+elvarofficial/teardown y whaleyxbt/claude-motion (MIT). Modelo 3D con three.js (MIT).
