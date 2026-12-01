@@ -1,4 +1,4 @@
-# BERMEJO ONE + CLARIA Pocket · Comprobaciones (30/11/2026)
+# BERMEJO ONE + CLARIA Pocket · Comprobaciones (01/12/2026)
 
 Versión para tu revisión. No se hizo el video.
 
