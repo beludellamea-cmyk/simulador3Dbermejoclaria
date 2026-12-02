@@ -76,3 +76,14 @@ Verificado en navegador simulado (Chromium con renderizado por software):
 - Capturas en `capturas/avatar_profe_escritorio.png` y `capturas/avatar_profe_celular.png`.
 
 Límites: es una interpretación estilizada, no un parecido exacto; el tatuaje es un medallión circular aproximado; en el celular el visor es bajo y el personaje se ve más chico que en escritorio. No se midió la fluidez en equipos reales ni en Safari de iPhone. Para apagarlo: `AVATAR_PROFE = false` en el código fuente.
+
+
+### Diálogo con voces (02/12/2026)
+
+Cambio: en la escena 2/15 el profe pregunta «CLARIA, ¿por qué mis alumnos se quejan tanto de mis trabajos?» y CLARIA responde «No sé, profe. Rezongaron todo el año… y terminaron diseñándole hasta un collar. Imagínese si no se quejaban.». Ambos textos aparecen como subtítulos. Se agregó boca visible (labios finos) y la boca del profe se mueve mientras habla. La barba volvió a ser corta. La escena dura unos 23 s.
+
+Voces: dos audios cortos sintetizados con ElevenLabs a partir de voces genéricas de la biblioteca (una masculina grave y ronca, de personaje ficticio; una femenina cálida para CLARIA). **No se clonó ni se imitó la voz de ninguna persona real.** Van incrustados en `index.html` (mp3 mono, unos 60 KB en total), así que funciona sin internet. Suenan solo si se activa «Voz: sí» (apagada de entrada); se pausan con el recorrido y se cortan al salir de la escena. Mientras habla el avatar, se silencia la voz genérica del navegador en ese paso.
+
+Verificado en navegador simulado: la pregunta arranca a los 7,2 s y la respuesta a los 12,9 s de la escena; sin errores de consola, sin pedidos externos, sin advertencias de WebGL al entrar y salir de la escena; subtítulos visibles en escritorio y celular. Capturas: `capturas/avatar_profe_dialogo_escritorio.png` y `capturas/avatar_profe_dialogo_celular.png`.
+
+Límites: la reproducción real del audio no se pudo escuchar en el entorno de prueba (solo se comprobó que se dispara en el momento previsto); falta probarlo en celulares reales y en Safari de iPhone, donde el audio exige el toque en «Voz».
