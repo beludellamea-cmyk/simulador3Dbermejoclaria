@@ -5,7 +5,7 @@ Versión para tu revisión. No se hizo el video.
 ## Qué cambió
 - **Diseño:** estudio de luces nuevo para los reflejos, champagne cepillado, sombras, modelos más grandes, líneas guía en el despiece, destello al conectar la gota y cámara que deriva suave en el recorrido.
 - **Información:** el recorrido tiene 15 pasos, desde el botón hasta la respuesta, con rótulos numerados sobre cada componente.
-- **Uso:** escenas de la gota como colgante y de la base en un aula. Las figuras no tienen rasgos.
+- **Uso:** escenas de la gota como colgante y de la base en un aula. Las figuras del aula no tienen rasgos; la del colgante es el avatar estilizado descrito al final de este documento.
 - **Accesibilidad:** letra más grande, menú «Accesibilidad», pausar y repetir, un botón por parte (con micrófono) y pestañas sin desplazamiento horizontal.
 - **Costos:** panel «¿Cuánto sale?» con prototipo, alternativa económica, producto final, IA mensual y validaciones pendientes.
 
@@ -62,3 +62,17 @@ Verificado en navegador simulado (Chromium con renderizado por software):
 - Capturas en `capturas/`: recorrido automático, vista explosionada, funciones, menú de accesibilidad y modo presentación.
 
 No verificado: celulares reales, Safari en iPhone, Firefox y proyectores físicos. La pantalla completa del navegador depende del permiso del dispositivo; en su defecto se usa una vista ampliada dentro de la página.
+
+## Avatar 3D de «La gota va con vos» (02/12/2026)
+
+Cambio: en la escena 2/15 el personaje genérico se reemplazó por un avatar 3D estilizado, inspirado en nuestro profesor (pelo corto oscuro con canas, anteojos rectangulares, barba corta, contextura robusta, remera negra lisa, pantalón gris, zapatillas negras con cordones blancos, tatuaje circular en el antebrazo derecho). Se usa con su permiso, confirmado por la autora, y está marcado en pantalla como «generado con IA». No se clonó su voz.
+
+Cómo está hecho: solo con código (three.js), sin fotos ni modelos externos, así que funciona sin internet. Aparece con partículas turquesa, respira y parpadea, se puede girar, lleva CLARIA Pocket de colgante, levanta la mano para activar la gota y esta responde con ondas de sonido y un ecualizador. La cámara hace un primer plano del colgante. Esta escena dura unos 19 s en el recorrido. El título y el texto de la escena, las demás etapas, los costos y las funciones no cambiaron.
+
+Verificado en navegador simulado (Chromium con renderizado por software):
+- Escritorio 1366×768 y celular 390×844: el personaje se ve completo y ninguna tarjeta lo tapa.
+- Sin pedidos externos (funciona sin conexión) y sin errores de consola, incluso al salir de la escena.
+- Escena del aula, otros pasos del recorrido y modo de movimiento reducido sin cambios.
+- Capturas en `capturas/avatar_profe_escritorio.png` y `capturas/avatar_profe_celular.png`.
+
+Límites: es una interpretación estilizada, no un parecido exacto; el tatuaje es un medallión circular aproximado; en el celular el visor es bajo y el personaje se ve más chico que en escritorio. No se midió la fluidez en equipos reales ni en Safari de iPhone. Para apagarlo: `AVATAR_PROFE = false` en el código fuente.
